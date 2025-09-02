@@ -26,6 +26,10 @@ const Home: React.FC<HomeProps> = () => {
           Your ticket to join the next-gen Web3 event. Connect, explore, and get inspired!
         </p>
 
+         <p className="text-gray-600 mb-6">
+          More text
+        </p>
+
         <div className="flex flex-col gap-4">
           <button
             className="btn btn-primary"
