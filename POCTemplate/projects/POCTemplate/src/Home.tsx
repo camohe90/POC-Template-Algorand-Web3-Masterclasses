@@ -34,6 +34,10 @@ const Home: React.FC<HomeProps> = () => {
           more text
         </p>
 
+         <p className="text-gray-600 mb-6">
+          more text 4
+        </p>
+
         <div className="flex flex-col gap-4">
           <button
             className="btn btn-primary"
